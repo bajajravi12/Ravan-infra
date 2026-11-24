@@ -27,6 +27,15 @@ function fileEpisodes():Episode[]{
     if (!episodes.some((ep) => ep.episodeNo === 76)) {
       episodes.push({"id":"bb20-ep76","episodeNo":76,"title":"Bigg Boss 20 — Episode 76","date":"2026-11-20","playerUrl":"https://biggboss20.live/video-player/xK32Rrr7FP7FeZ9yCvlERYbs-ug-OP2PPyjj4HZ2Sub8uB8zGYvbKEKkW81kSC53LDNfuaw9i--F4vmvLq1cXUXc_jslZv_5Z7SqukgEYOuqNGpp4xfs8dX07WUd1vT0iAaE5VIq90O0geMlEmlg72rg8NhlgjFy9q00mxYCCrNu07D0a54"});
     }
+    if (!episodes.some((ep) => ep.episodeNo === 77)) {
+      episodes.push({"id":"bb20-ep77","episodeNo":77,"title":"Bigg Boss 20 — Episode 77","date":"2026-11-21","playerUrl":"https://biggboss20.live/video-player/_rdkESu5Fyc9J8ZK__etUvAakckbNJPD-zBN4aqBmWEoLoKKGkh6gYFJauHN5vHLXtsTYSaw1gy8kPtIfJQ-yJovHeNj72tgQR4hcSnzrjsQKS09pOCMaIQw8L8o0r958mcV0Pk1Bgz_SYyp6_ehRY9M_mE_hRhrrnYcig3CoXrLNFWLd8I"});
+    }
+    if (!episodes.some((ep) => ep.episodeNo === 78)) {
+      episodes.push({"id":"bb20-ep78","episodeNo":78,"title":"Bigg Boss 20 — Episode 78","date":"2026-11-22","playerUrl":"https://biggboss20.live/video-player/_mcaCGsgnGVFVlmhqmvElAWk1iBjUWxoh_aVZA0xrwBXZYtsMetFpBUpxvASPswawvYBg35Vc8ap26iN1dZhc0ZBVS40duJiPEHMMP3ucm8WZSe-b796GlCm4R4G4x380MNTrtPvpObQYzWp0WJPzvuvcmM_tYZjMNrv002IjLZ_S_R9In8"});
+    }
+    if (!episodes.some((ep) => ep.episodeNo === 79)) {
+      episodes.push({"id":"bb20-ep79","episodeNo":79,"title":"Bigg Boss 20 — Episode 79","date":"2026-11-23","playerUrl":"https://biggboss20.live/video-player/d9lICKKm5tvq0ESRzRBxa7UVvg76aoN80CDo_wF1-H71UBBWKdSL8tRqSRpXuHI8EKrJIXbwC7nz7xoDm7apnuXsvj2eVnW9zeQDBjxlNM8LmMdmGx-RyFdS4aHRat5LUcj3xsc_Q5QKjCP4GTtdLpERBtFxyz3sp-5I6qv_ZpxJWEDrEL0"});
+    }
     if (!episodes.some((ep) => ep.episodeNo === 72)) {
       episodes.push({"id":"bb20-ep72","episodeNo":72,"title":"Bigg Boss 20 — Episode 72","date":"2026-11-16","playerUrl":"https://biggboss20.live/video-player/MUVO6f0-praFwxCkSeJ40byZYmPBbLNBXdVTcuNDGFYli5au1dQgTet1Hnga3O-FKhl8kPAM_bbh0GCTU9ozggIhiLcsJ8OxuBJl6WoTPbEsGJzVoqlYv84CfAf5St-rIgdlKriAl4xicK8wBR6hHzLePylEVZmHWss3HvT0T8Onhp9nBUo"});
     }
@@ -373,6 +382,18 @@ export async function getEpisodes():Promise<Episode[]>{
 
   await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
     VALUES ('bb20-ep76', 76, 'Bigg Boss 20 — Episode 76', '2026-11-20', 'https://biggboss20.live/video-player/xK32Rrr7FP7FeZ9yCvlERYbs-ug-OP2PPyjj4HZ2Sub8uB8zGYvbKEKkW81kSC53LDNfuaw9i--F4vmvLq1cXUXc_jslZv_5Z7SqukgEYOuqNGpp4xfs8dX07WUd1vT0iAaE5VIq90O0geMlEmlg72rg8NhlgjFy9q00mxYCCrNu07D0a54')
+    ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
+  await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
+    VALUES ('bb20-ep77', 77, 'Bigg Boss 20 — Episode 77', '2026-11-21', 'https://biggboss20.live/video-player/_rdkESu5Fyc9J8ZK__etUvAakckbNJPD-zBN4aqBmWEoLoKKGkh6gYFJauHN5vHLXtsTYSaw1gy8kPtIfJQ-yJovHeNj72tgQR4hcSnzrjsQKS09pOCMaIQw8L8o0r958mcV0Pk1Bgz_SYyp6_ehRY9M_mE_hRhrrnYcig3CoXrLNFWLd8I')
+    ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
+  await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
+    VALUES ('bb20-ep78', 78, 'Bigg Boss 20 — Episode 78', '2026-11-22', 'https://biggboss20.live/video-player/_mcaCGsgnGVFVlmhqmvElAWk1iBjUWxoh_aVZA0xrwBXZYtsMetFpBUpxvASPswawvYBg35Vc8ap26iN1dZhc0ZBVS40duJiPEHMMP3ucm8WZSe-b796GlCm4R4G4x380MNTrtPvpObQYzWp0WJPzvuvcmM_tYZjMNrv002IjLZ_S_R9In8')
+    ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
+  await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
+    VALUES ('bb20-ep79', 79, 'Bigg Boss 20 — Episode 79', '2026-11-23', 'https://biggboss20.live/video-player/d9lICKKm5tvq0ESRzRBxa7UVvg76aoN80CDo_wF1-H71UBBWKdSL8tRqSRpXuHI8EKrJIXbwC7nz7xoDm7apnuXsvj2eVnW9zeQDBjxlNM8LmMdmGx-RyFdS4aHRat5LUcj3xsc_Q5QKjCP4GTtdLpERBtFxyz3sp-5I6qv_ZpxJWEDrEL0')
     ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
 
   await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
