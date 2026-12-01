@@ -42,6 +42,18 @@ function fileEpisodes():Episode[]{
     if (!episodes.some((ep) => ep.episodeNo === 81)) {
       episodes.push({"id":"bb20-ep81","episodeNo":81,"title":"Bigg Boss 20 — Episode 81","date":"2026-11-25","playerUrl":"https://biggboss20.live/video-player/G5vKdFrsj5vAdtpMS2LjAVWLYB1-uejQrFKlBTx80ncJ6LCWDFcox7iFSYxzE5-1p4fLVTMkRQbOk435TSmTQkS6g_ewAUQ9d8rZ6hnioWZOw8i0NCbxfK-jz80kCTQTgv-M-gqrjq4DrmrTlHTAtdHg7xTfXXaDC9ps02ldKRze5iUtArg"});
     }
+    if (!episodes.some((ep) => ep.episodeNo === 83)) {
+      episodes.push({"id":"bb20-ep83","episodeNo":83,"title":"Bigg Boss 20 — Episode 83","date":"2026-11-27","playerUrl":"https://biggboss20.live/video-player/WPol-y2pCUVZhvgDGcDFg09OK1D0bZUk3KyqwkDkYYtNXT4RQrX2-fjCD_gLzBWaGkNN1dQpfxsdDMwYKHynq14IkoVsB8xeRKVbbgOO5RQbMmKc2n_6DXcjhOqTNAPg-big2CPAk8Re3FakS-A_FnHL68gZEeOxwiE4YTCAzUL8KwndxEo"});
+    }
+    if (!episodes.some((ep) => ep.episodeNo === 84)) {
+      episodes.push({"id":"bb20-ep84","episodeNo":84,"title":"Bigg Boss 20 — Episode 84","date":"2026-11-28","playerUrl":"https://biggboss20.live/video-player/g4Qr0d74W4VdfJMQeBCDFu00uiP5s-gZ-jTqN_ed11e4W_DyzLcvfAVz_T4xL8B1yP4Ne-0CZMnqnQuTgREULwS4KL4I016_fM5Gca9Nkm4U6L9DaLEdTfUKE88lIR6pKOZLvVWOTEYIjON75K7Rd-ka1BqdwoGbY8bfasNVbtsG4V07mGw"});
+    }
+    if (!episodes.some((ep) => ep.episodeNo === 85)) {
+      episodes.push({"id":"bb20-ep85","episodeNo":85,"title":"Bigg Boss 20 — Episode 85","date":"2026-11-29","playerUrl":"https://biggboss20.live/video-player/uk8Iz5-Fi3bug1BHep0tKcOcHS7QPSoCJnFGuPXsV9TRwdKCuyfmS_8h5chs6Mel0cnBgev3napUlGcrAHZYeQYPhesK80ZDNupxw3z_skGZ9Ip-XzsEDFnhQwDr6gSx7nKd_b9TMxQRTnt-oKfiSpIFBhCjElygc022-LWobswz8LXQGR0"});
+    }
+    if (!episodes.some((ep) => ep.episodeNo === 86)) {
+      episodes.push({"id":"bb20-ep86","episodeNo":86,"title":"Bigg Boss 20 — Episode 86","date":"2026-11-30","playerUrl":"https://biggboss20.live/video-player/MkBWDD9Yug2h6zGT4hPUUWdcHCjl1OHz8eSnI39y1n--mcSLPTUTkQpdlOGPCOC1LLc1Nk6TWNWFDAm78qIz2kwU4dVwETHfyLWIJZAEF_3hfhLepKUnFLoDcEXlH9atfskBgb1X1twlzs7C37DvR8lxdvNESnTj3a2zEToJZP2ji22lUOw"});
+    }
     if (!episodes.some((ep) => ep.episodeNo === 82)) {
       episodes.push({"id":"bb20-ep82","episodeNo":82,"title":"Bigg Boss 20 — Episode 82","date":"2026-11-26","playerUrl":"https://biggboss20.live/video-player/lKZ0-Jbe6ss_QLrR5ql-MxeqWPGWQhvITvmLmhKzSrVed8Id0oN_XrBGblXJGxePoTzu96r8es6nRjmcjVMe6QCPXcTQw-97jTcVM_Tv16lvMMaOia-aPAvLq92RHWnl3nwYdk8yn0i58puMuxcN7YrG-O66U1QBihrPjtU4mbVNoaxHeBM"});
     }
@@ -416,6 +428,24 @@ export async function getEpisodes():Promise<Episode[]>{
   await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
     VALUES ('bb20-ep82', 82, 'Bigg Boss 20 — Episode 82', '2026-11-26', 'https://biggboss20.live/video-player/lKZ0-Jbe6ss_QLrR5ql-MxeqWPGWQhvITvmLmhKzSrVed8Id0oN_XrBGblXJGxePoTzu96r8es6nRjmcjVMe6QCPXcTQw-97jTcVM_Tv16lvMMaOia-aPAvLq92RHWnl3nwYdk8yn0i58puMuxcN7YrG-O66U1QBihrPjtU4mbVNoaxHeBM')
     ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
+
+  await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
+    VALUES ('bb20-ep83', 83, 'Bigg Boss 20 — Episode 83', '2026-11-27', 'https://biggboss20.live/video-player/WPol-y2pCUVZhvgDGcDFg09OK1D0bZUk3KyqwkDkYYtNXT4RQrX2-fjCD_gLzBWaGkNN1dQpfxsdDMwYKHynq14IkoVsB8xeRKVbbgOO5RQbMmKc2n_6DXcjhOqTNAPg-big2CPAk8Re3FakS-A_FnHL68gZEeOxwiE4YTCAzUL8KwndxEo')
+    ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
+  await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
+    VALUES ('bb20-ep84', 84, 'Bigg Boss 20 — Episode 84', '2026-11-28', 'https://biggboss20.live/video-player/g4Qr0d74W4VdfJMQeBCDFu00uiP5s-gZ-jTqN_ed11e4W_DyzLcvfAVz_T4xL8B1yP4Ne-0CZMnqnQuTgREULwS4KL4I016_fM5Gca9Nkm4U6L9DaLEdTfUKE88lIR6pKOZLvVWOTEYIjON75K7Rd-ka1BqdwoGbY8bfasNVbtsG4V07mGw')
+    ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
+  await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
+    VALUES ('bb20-ep85', 85, 'Bigg Boss 20 — Episode 85', '2026-11-29', 'https://biggboss20.live/video-player/uk8Iz5-Fi3bug1BHep0tKcOcHS7QPSoCJnFGuPXsV9TRwdKCuyfmS_8h5chs6Mel0cnBgev3napUlGcrAHZYeQYPhesK80ZDNupxw3z_skGZ9Ip-XzsEDFnhQwDr6gSx7nKd_b9TMxQRTnt-oKfiSpIFBhCjElygc022-LWobswz8LXQGR0')
+    ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
+  await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
+    VALUES ('bb20-ep86', 86, 'Bigg Boss 20 — Episode 86', '2026-11-30', 'https://biggboss20.live/video-player/MkBWDD9Yug2h6zGT4hPUUWdcHCjl1OHz8eSnI39y1n--mcSLPTUTkQpdlOGPCOC1LLc1Nk6TWNWFDAm78qIz2kwU4dVwETHfyLWIJZAEF_3hfhLepKUnFLoDcEXlH9atfskBgb1X1twlzs7C37DvR8lxdvNESnTj3a2zEToJZP2ji22lUOw')
+    ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
 
   await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
     VALUES ('bb20-ep72', 72, 'Bigg Boss 20 — Episode 72', '2026-11-16', 'https://biggboss20.live/video-player/MUVO6f0-praFwxCkSeJ40byZYmPBbLNBXdVTcuNDGFYli5au1dQgTet1Hnga3O-FKhl8kPAM_bbh0GCTU9ozggIhiLcsJ8OxuBJl6WoTPbEsGJzVoqlYv84CfAf5St-rIgdlKriAl4xicK8wBR6hHzLePylEVZmHWss3HvT0T8Onhp9nBUo')
