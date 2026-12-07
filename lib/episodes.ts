@@ -60,6 +60,12 @@ function fileEpisodes():Episode[]{
     if (!episodes.some((ep) => ep.episodeNo === 89)) {
       episodes.push({"id":"bb20-ep89","episodeNo":89,"title":"Bigg Boss 20 — Episode 89","date":"2026-12-03","playerUrl":"https://biggboss20.live/video-player/g2Yy6GHlW_nJBbx2SMkzKS9R2ydjyk2q_syLFSMfDT18f7lOymTu8YiMpFro51NWxNU4jZYsH40HL8EW2NR4KxASakLGrida3Yl-yIiFeb_weo-B1ahzZkMFPUekbct0ZWWKsqhGq8HWePlJzbA4rFaJUdHZWbH6ReNZohH089LNvBmHpJI"});
     }
+    if (!episodes.some((ep) => ep.episodeNo === 91)) {
+      episodes.push({"id":"bb20-ep91","episodeNo":91,"title":"Bigg Boss 20 — Episode 91","date":"2026-12-05","playerUrl":"https://biggboss20.live/video-player/J2_HyG2QhPqjy6FjmhBkWT6zy_xbsR7x8BnhprOdzEPwrmjy55MiVVblFOG7j15-YntKyi_c_1a-JrfRgi862jCTXxcFhLRnoqGurSiTySW5LAAl-48md9ItFzVgc3DJomRm9hkMvHx_zsYwFvujZdWanhFp6QunjnHOve0Ipeakt7raJnI"});
+    }
+    if (!episodes.some((ep) => ep.episodeNo === 92)) {
+      episodes.push({"id":"bb20-ep92","episodeNo":92,"title":"Bigg Boss 20 — Episode 92","date":"2026-12-06","playerUrl":"https://biggboss20.live/video-player/q_P6mcfTFOE4WGmWsyNTj8PSMI0DMUTXMVZnCJOQ43824mwYM1G7vJIeU59-ARBfBtB6xTCbONHahmYsFy2FXIgLZ7NjhIseIH_fxWrQZeiqgiLCahy0GGRTtMY0b5KLfldrbr5SeNdGE3Aze_a9Ro5Rg8t5vo-z6Fqlm29-2yjliGC_dEA"});
+    }
     if (!episodes.some((ep) => ep.episodeNo === 90)) {
       episodes.push({"id":"bb20-ep90","episodeNo":90,"title":"Bigg Boss 20 — Episode 90","date":"2026-12-04","playerUrl":"https://biggboss20.live/video-player/gHk2qWWv-TSH_QCdNv4IAKImUSHoL6BOQBkxKmQWQmmabkkKpWnVCkdyrrqyTGethk_tH264Uie-esBxXHj4RqcJ8Ydd_ADh-AwE2G0TZKOLybI2-nMepL5fD1a1tyhXWe8H8030R7nFzk_3m61CfZYGCmCArZ3hwsOwxi8fdMmnO1RtlFI"});
     }
@@ -474,6 +480,16 @@ export async function getEpisodes():Promise<Episode[]>{
   await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
     VALUES ('bb20-ep90', 90, 'Bigg Boss 20 — Episode 90', '2026-12-04', 'https://biggboss20.live/video-player/gHk2qWWv-TSH_QCdNv4IAKImUSHoL6BOQBkxKmQWQmmabkkKpWnVCkdyrrqyTGethk_tH264Uie-esBxXHj4RqcJ8Ydd_ADh-AwE2G0TZKOLybI2-nMepL5fD1a1tyhXWe8H8030R7nFzk_3m61CfZYGCmCArZ3hwsOwxi8fdMmnO1RtlFI')
     ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
+
+  await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
+    VALUES ('bb20-ep91', 91, 'Bigg Boss 20 — Episode 91', '2026-12-05', 'https://biggboss20.live/video-player/J2_HyG2QhPqjy6FjmhBkWT6zy_xbsR7x8BnhprOdzEPwrmjy55MiVVblFOG7j15-YntKyi_c_1a-JrfRgi862jCTXxcFhLRnoqGurSiTySW5LAAl-48md9ItFzVgc3DJomRm9hkMvHx_zsYwFvujZdWanhFp6QunjnHOve0Ipeakt7raJnI')
+    ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
+  await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
+    VALUES ('bb20-ep92', 92, 'Bigg Boss 20 — Episode 92', '2026-12-06', 'https://biggboss20.live/video-player/q_P6mcfTFOE4WGmWsyNTj8PSMI0DMUTXMVZnCJOQ43824mwYM1G7vJIeU59-ARBfBtB6xTCbONHahmYsFy2FXIgLZ7NjhIseIH_fxWrQZeiqgiLCahy0GGRTtMY0b5KLfldrbr5SeNdGE3Aze_a9Ro5Rg8t5vo-z6Fqlm29-2yjliGC_dEA')
+    ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
 
 
 
