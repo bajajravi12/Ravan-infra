@@ -63,6 +63,15 @@ function fileEpisodes():Episode[]{
     if (!episodes.some((ep) => ep.episodeNo === 91)) {
       episodes.push({"id":"bb20-ep91","episodeNo":91,"title":"Bigg Boss 20 — Episode 91","date":"2026-12-05","playerUrl":"https://biggboss20.live/video-player/J2_HyG2QhPqjy6FjmhBkWT6zy_xbsR7x8BnhprOdzEPwrmjy55MiVVblFOG7j15-YntKyi_c_1a-JrfRgi862jCTXxcFhLRnoqGurSiTySW5LAAl-48md9ItFzVgc3DJomRm9hkMvHx_zsYwFvujZdWanhFp6QunjnHOve0Ipeakt7raJnI"});
     }
+    if (!episodes.some((ep) => ep.episodeNo === 93)) {
+      episodes.push({"id":"bb20-ep93","episodeNo":93,"title":"Bigg Boss 20 — Episode 93","date":"2026-12-07","playerUrl":"https://biggboss20.live/video-player/hVxri3uzWherfg2W3ckiUkXm9H6l4L76OMim4gYbTQwGSB4nfA3A8Zn9DGPCMVEBGPC7_rCzuWBgcbG6UxaXYui6rvM63U-mAzBhHUFwdp2uqXTIBh0hSy8c7msOMT5e-zPUWvqpWjU_lQJck6e_keMzYGbzlbLFJWLdxIkJxRMIcfgNdR8"});
+    }
+    if (!episodes.some((ep) => ep.episodeNo === 94)) {
+      episodes.push({"id":"bb20-ep94","episodeNo":94,"title":"Bigg Boss 20 — Episode 94","date":"2026-12-08","playerUrl":"https://biggboss20.live/video-player/9PGrEGVYC-vYFWH4spcisMKdWCDhjZhZZi___9NsmaH05oLWOx28AumEoPz6iMqNR0-vgEaWhCmmD-bh4YmGZRY2jCQbdblo0puW5QtghZY_Y5_CCXbO5zb_YF43fYV6IZElzPKIjCRA21mH1HIdEtk-NJXmWjopPMvHpKEBBQmvIK2SNZk"});
+    }
+    if (!episodes.some((ep) => ep.episodeNo === 95)) {
+      episodes.push({"id":"bb20-ep95","episodeNo":95,"title":"Bigg Boss 20 — Episode 95","date":"2026-12-09","playerUrl":"https://biggboss20.live/video-player/e4IDyin_qYJ0Nw-EE3hwqshv2AYCto9-JsHLxwjjypNtYhsfQ2CeP5i9jwEZc9jz2jAiJBU_40_MuuJ0IcdjKBNJXpPvvxFnmarP_RYBvj3M05cMvO-rTN61ythdwkxIwTEB7x8c8YfXz5E-b5rNYKg6z24K4GbCTwrH6ZJkGsJpR_ZR2Vo"});
+    }
     if (!episodes.some((ep) => ep.episodeNo === 92)) {
       episodes.push({"id":"bb20-ep92","episodeNo":92,"title":"Bigg Boss 20 — Episode 92","date":"2026-12-06","playerUrl":"https://biggboss20.live/video-player/q_P6mcfTFOE4WGmWsyNTj8PSMI0DMUTXMVZnCJOQ43824mwYM1G7vJIeU59-ARBfBtB6xTCbONHahmYsFy2FXIgLZ7NjhIseIH_fxWrQZeiqgiLCahy0GGRTtMY0b5KLfldrbr5SeNdGE3Aze_a9Ro5Rg8t5vo-z6Fqlm29-2yjliGC_dEA"});
     }
@@ -489,6 +498,20 @@ export async function getEpisodes():Promise<Episode[]>{
   await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
     VALUES ('bb20-ep92', 92, 'Bigg Boss 20 — Episode 92', '2026-12-06', 'https://biggboss20.live/video-player/q_P6mcfTFOE4WGmWsyNTj8PSMI0DMUTXMVZnCJOQ43824mwYM1G7vJIeU59-ARBfBtB6xTCbONHahmYsFy2FXIgLZ7NjhIseIH_fxWrQZeiqgiLCahy0GGRTtMY0b5KLfldrbr5SeNdGE3Aze_a9Ro5Rg8t5vo-z6Fqlm29-2yjliGC_dEA')
     ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
+
+  await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
+    VALUES ('bb20-ep93', 93, 'Bigg Boss 20 — Episode 93', '2026-12-07', 'https://biggboss20.live/video-player/hVxri3uzWherfg2W3ckiUkXm9H6l4L76OMim4gYbTQwGSB4nfA3A8Zn9DGPCMVEBGPC7_rCzuWBgcbG6UxaXYui6rvM63U-mAzBhHUFwdp2uqXTIBh0hSy8c7msOMT5e-zPUWvqpWjU_lQJck6e_keMzYGbzlbLFJWLdxIkJxRMIcfgNdR8')
+    ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
+  await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
+    VALUES ('bb20-ep94', 94, 'Bigg Boss 20 — Episode 94', '2026-12-08', 'https://biggboss20.live/video-player/9PGrEGVYC-vYFWH4spcisMKdWCDhjZhZZi___9NsmaH05oLWOx28AumEoPz6iMqNR0-vgEaWhCmmD-bh4YmGZRY2jCQbdblo0puW5QtghZY_Y5_CCXbO5zb_YF43fYV6IZElzPKIjCRA21mH1HIdEtk-NJXmWjopPMvHpKEBBQmvIK2SNZk')
+    ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
+  await sql`INSERT INTO episodes (id, episode_no, title, date, player_url)
+    VALUES ('bb20-ep95', 95, 'Bigg Boss 20 — Episode 95', '2026-12-09', 'https://biggboss20.live/video-player/e4IDyin_qYJ0Nw-EE3hwqshv2AYCto9-JsHLxwjjypNtYhsfQ2CeP5i9jwEZc9jz2jAiJBU_40_MuuJ0IcdjKBNJXpPvvxFnmarP_RYBvj3M05cMvO-rTN61ythdwkxIwTEB7x8c8YfXz5E-b5rNYKg6z24K4GbCTwrH6ZJkGsJpR_ZR2Vo')
+    ON CONFLICT (id) DO UPDATE SET player_url = EXCLUDED.player_url, title = EXCLUDED.title, date = EXCLUDED.date`;
+
 
 
 
